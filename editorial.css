@@ -4,3 +4,62 @@ body{background:white;color:var(--ink);font-family:'Trebuchet MS',Arial,sans-ser
 /* The dedicated journey uses the same palette and open, illustrated composition. */
 .intro{padding:40px 0 25px}.lead{max-width:760px}.art{background:white;border-radius:0;overflow:visible}.art img{width:100%;height:auto;aspect-ratio:auto;max-height:430px;object-fit:contain}.art figcaption{background:#fff3f0;color:#493b3c;border-radius:22px 0 22px 0;padding:15px 22px}.availability{color:#b62f36}.journey{margin:45px 0}.stations:before{background:#ffc6c6}.station b{border-color:#ffb1b1;color:#b62f36;background:white}.station[aria-pressed=true] b{background:var(--coral);border-color:var(--coral);color:#242527;box-shadow:0 0 0 6px #fff0ed}.context{background:#fff3f0}.explorer{border-color:#ead6d2;border-radius:32px 0 32px 0}.context-illustration{width:100%;height:190px;object-fit:contain;margin-bottom:12px;background:white}.context p{color:#5d5051}.context h3{font-weight:500}.concierge{border-color:#e4c9c4}.avatar{background:var(--coral);color:#242527}.pill[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#242527}.channel[aria-pressed=true]{background:#ffdcd6}.bubble.patient{background:#f0f2f4}.bubble.agent{background:#ffded8;color:#342d2f}.coordination{background:#faf4e9;border-left-color:#d9a152}.plan{background:white}.btn-primary{color:#242527}.form-check-input{accent-color:#bc2e36}
 @media(max-width:800px){.wrap{padding:0 24px}.hero{grid-template-columns:1fr;gap:20px;padding:28px 0 35px}.hero-illustration{max-height:330px;object-fit:contain}.card{gap:26px;padding:38px 0;min-height:0}.support{padding:30px;gap:28px}.support h2{font-size:35px}.journey-teaser{gap:25px}}@media(max-width:600px){header{flex-wrap:wrap;gap:14px;align-items:center}nav,.nav{flex-wrap:wrap;gap:13px}.nav a:first-child{display:inline-block}.nav a:last-child{padding:9px 12px;font-size:13px}.hero h1{font-size:42px}.hero p.intro{font-size:17px}.card{grid-template-columns:1fr;gap:18px}.card:nth-child(even){direction:ltr}.card-illustration{max-height:250px;grid-row:2}.card p{font-size:17px}.card h2{font-size:34px}.support{grid-template-columns:1fr;margin:25px 0 40px;border-radius:32px 0 32px 0;padding:26px}.journey-teaser{grid-template-columns:1fr}.journey-teaser img{max-height:270px;object-fit:contain}.evidence{padding:28px;gap:20px}.action-section{padding:38px 0}.art img{max-height:290px}.art figcaption{font-size:13px}.context-illustration{height:160px}.stations .station{font-size:13px}.ctas .button{font-size:14px}h1{letter-spacing:-1.5px}}
+
+/* =====================================
+   SPF / MOLARBEAR VISUAL RESTORATION
+   ===================================== */
+
+:root {
+  --purple: #8B5CF6;
+  --coral: #A78BFA;
+  --lime: #B7FF00;
+}
+
+/* Restore gradient treatment */
+.support,
+.evidence,
+.calc-results {
+  background: linear-gradient(
+    110deg,
+    #8B5CF6 0%,
+    #A78BFA 48%,
+    #B7FF00 100%
+  ) !important;
+  color: #272c30 !important;
+}
+
+/* Restore visibility of third story column */
+.card:last-child {
+  background: linear-gradient(
+    135deg,
+    #8B5CF6 0%,
+    #B7FF00 100%
+  ) !important;
+  color: #272c30 !important;
+  padding: 40px;
+  border-radius: 24px;
+}
+
+.card:last-child p,
+.card:last-child h2,
+.card:last-child .step,
+.card:last-child .source {
+  color: #272c30 !important;
+}
+
+/* Restore CTA alignment to the left */
+.ctas {
+  display: flex;
+  justify-content: flex-start !important;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+}
+
+/* Keep mobile CTA alignment consistent */
+@media (max-width: 600px) {
+  .ctas {
+    justify-content: flex-start !important;
+    flex-wrap: wrap;
+  }
+}
