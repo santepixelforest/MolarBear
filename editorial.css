@@ -63,3 +63,195 @@ body{background:white;color:var(--ink);font-family:'Trebuchet MS',Arial,sans-ser
     flex-wrap: wrap;
   }
 }
+
+/* ==========================================
+   SPF / MOLARBEAR — CONSOLIDATED DESIGN UPDATE
+   ========================================== */
+
+/* 1. Brand colours */
+:root {
+  --purple: #8B5CF6;
+  --coral: #A78BFA;
+  --lime: #B7FF00;
+  --ink: #272c30;
+  --paper: #fff;
+  --muted: #626568;
+  --border: #e2dfdc;
+  --foreground: var(--ink);
+  --background: #fff;
+}
+
+/* 2. Global colour updates */
+body {
+  background: #fff;
+  color: var(--ink);
+}
+
+.eyebrow,
+.card .step,
+.availability,
+.stats .target strong,
+.evidence .eyebrow,
+.result span {
+  color: #8B5CF6 !important;
+}
+
+.brand i,
+.brand span,
+h1 span {
+  color: #8B5CF6;
+}
+
+.nav a[href='/patient-journey/'],
+nav a[aria-current] {
+  color: #8B5CF6;
+}
+
+/* 3. Buttons and CTAs */
+.nav a:last-child,
+.button.primary,
+.btn-primary,
+.ctas .button.primary,
+.card:last-child .button,
+.journey-teaser .button {
+  background: #B7FF00 !important;
+  color: #272c30 !important;
+  border-color: #B7FF00 !important;
+}
+
+.ctas {
+  display: flex;
+  justify-content: flex-start !important;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+}
+
+/* 4. Gradient treatment */
+.support,
+.evidence,
+.calc-results {
+  background: linear-gradient(
+    110deg,
+    #8B5CF6 0%,
+    #A78BFA 48%,
+    #B7FF00 100%
+  ) !important;
+  color: #272c30 !important;
+}
+
+.support h2,
+.support p,
+.support .lede,
+.support-list p,
+.support .section-label,
+.support-list .n,
+.support .journey-link,
+.evidence p,
+.evidence small,
+.evidence strong,
+.evidence h2,
+.evidence .result,
+.calc-results dt,
+.calc-results p,
+.calc-results dd {
+  color: #272c30 !important;
+}
+
+.support-list li,
+.calc-results dl div {
+  border-color: rgba(39, 44, 48, 0.2);
+}
+
+/* 5. Third card — improve text readability */
+.card:last-child {
+  background: #fff !important;
+  color: #272c30 !important;
+}
+
+.card:last-child p,
+.card:last-child h2,
+.card:last-child .step,
+.card:last-child .source {
+  color: #5e5e64 !important;
+}
+
+.card:last-child .step {
+  color: #8B5CF6 !important;
+}
+
+/* 6. Restore CTA alignment */
+.card .ctas,
+.card .button,
+.ctas {
+  text-align: left;
+}
+
+.ctas {
+  justify-content: flex-start !important;
+}
+
+.card:last-child .button {
+  background: #B7FF00 !important;
+  color: #272c30 !important;
+}
+
+/* 7. Supporting visual elements */
+.step b {
+  border-color: #A78BFA !important;
+}
+
+.card:last-child .step b {
+  border-color: #A78BFA !important;
+}
+
+.evidence {
+  border-color: #A78BFA;
+}
+
+.explorer {
+  border-color: #A78BFA;
+}
+
+.stations:before {
+  background: #A78BFA;
+}
+
+.station b {
+  border-color: #A78BFA;
+  color: #8B5CF6;
+}
+
+.station[aria-pressed="true"] b,
+.pill[aria-pressed="true"] {
+  background: #B7FF00;
+  border-color: #B7FF00;
+  color: #272c30;
+}
+
+.avatar {
+  background: #B7FF00;
+  color: #272c30;
+}
+
+/* 8. Mobile styling */
+@media (max-width: 600px) {
+  .ctas {
+    justify-content: flex-start !important;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .support {
+    background: linear-gradient(
+      110deg,
+      #8B5CF6 0%,
+      #A78BFA 48%,
+      #B7FF00 100%
+    ) !important;
+  }
+
+  .card:last-child p {
+    color: #5e5e64 !important;
+  }
+}
